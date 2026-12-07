@@ -1,0 +1,11 @@
+{
+    "model": "Random Forest",
+    "training_rows": 6361,
+    "testing_rows": 2121,
+    "threshold": 0.5,
+    "roc_auc": 0.8104113065113516,
+    "pr_auc": 0.45782003756584094,
+    "precision": 0.6268656716417911,
+    "recall": 0.134185303514377,
+    "f1_score": 0.22105263157894736
+}

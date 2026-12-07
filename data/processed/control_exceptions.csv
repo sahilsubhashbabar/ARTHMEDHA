@@ -1,0 +1,1477 @@
+application_id,risk_type,severity,finding_category,evidence
+APP00032,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00067,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00075,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00105,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00151,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00208,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00303,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00352,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00598,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00656,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00687,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00723,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00781,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00786,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00846,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00860,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00880,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00926,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00939,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00948,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01032,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01071,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01109,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01144,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01146,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01176,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01212,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01244,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01262,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01273,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01277,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01316,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01344,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01356,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01457,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01485,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01508,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01532,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01538,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01562,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01644,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01661,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01710,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01735,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01791,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01816,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01825,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01840,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01845,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01883,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01893,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01917,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP01967,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02008,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02029,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02047,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02112,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02120,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02147,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02153,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02185,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02266,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02277,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02289,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02329,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02333,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02468,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02581,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02630,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02635,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02659,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02662,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02663,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02689,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02698,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02714,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02731,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02772,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02793,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02829,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02846,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02848,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02911,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02917,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP02988,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03037,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03117,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03146,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03187,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03336,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03339,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03417,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03465,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03493,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03494,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03531,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03543,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03544,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03557,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03573,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03574,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03607,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03620,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03628,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03655,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03672,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03708,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03739,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03762,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03813,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03827,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03849,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03881,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03898,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03930,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP03984,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04004,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04069,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04119,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04152,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04201,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04231,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04236,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04260,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04266,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04289,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04336,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04348,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04369,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04382,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04437,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04492,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04549,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04632,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04653,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04695,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04705,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04755,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04757,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04762,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04809,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04827,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04956,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04974,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP04997,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05051,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05063,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05095,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05145,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05157,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05216,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05313,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05368,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05448,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05526,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05572,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05595,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05612,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05654,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05718,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05723,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05751,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05791,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05801,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05830,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05831,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05840,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05875,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP05914,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06009,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06079,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06101,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06106,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06169,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06170,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06247,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06255,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06322,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06335,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06355,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06394,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06397,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06446,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06517,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06592,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06600,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06612,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06648,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06778,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06821,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06838,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06912,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP06954,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07084,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07109,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07111,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07161,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07192,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07225,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07324,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07326,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07337,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07365,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07446,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07471,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07491,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07533,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07611,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07672,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07702,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07709,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07732,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07786,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07852,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07857,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07873,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07876,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07893,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07918,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07959,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP07980,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08015,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08061,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08077,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08152,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08216,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08245,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08255,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08279,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08410,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08436,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08450,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08470,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08488,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08545,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08604,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08713,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08730,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08779,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08823,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08845,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08866,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08889,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP08932,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09045,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09097,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09162,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09193,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09240,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09248,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09285,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09314,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09324,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09330,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09375,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09411,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09426,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09445,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09470,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09484,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09497,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09532,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09554,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09579,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09583,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09614,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09622,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09632,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09637,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09651,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09656,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09662,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09713,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09721,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09736,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09802,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09880,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09900,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09921,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP09969,KYC verification missing,High,Control exception,KYC verification missing on approved application
+APP00057,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00225,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00246,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00270,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00365,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00400,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00444,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00466,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00477,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00628,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00690,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00710,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00831,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00857,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00858,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00893,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00901,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00952,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00989,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01100,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01101,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01215,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01252,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01271,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01272,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01643,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01762,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01763,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01837,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01863,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01868,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01918,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01919,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP01951,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02085,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02109,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02127,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02172,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02184,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02231,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02316,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02353,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02392,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02458,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02502,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02530,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02550,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02750,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02808,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02821,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02904,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02905,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP02937,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03057,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03402,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03403,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03491,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03531,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03570,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03622,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03637,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03653,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03682,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP03892,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04063,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04144,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04225,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04258,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04333,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04449,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04454,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04481,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04502,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04519,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04588,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04600,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04657,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04661,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04889,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04915,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04978,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP04988,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05070,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05071,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05110,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05111,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05186,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05220,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05246,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05347,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05388,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05392,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05410,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05467,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05507,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05567,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05629,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05728,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05837,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05910,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP05914,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06001,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06033,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06156,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06227,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06260,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06285,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06297,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06360,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06431,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06552,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06677,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06763,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06765,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06777,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP06993,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07017,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07042,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07086,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07120,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07150,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07153,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07241,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07253,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07263,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07284,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07294,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07329,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07343,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07386,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07437,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07441,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07443,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07533,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07605,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07641,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07707,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07740,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07741,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07803,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07858,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP07896,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08003,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08009,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08096,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08231,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08317,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08342,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08485,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08541,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08611,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08622,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08682,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08732,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08904,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08921,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP08992,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09199,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09300,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09308,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09318,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09406,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09411,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09413,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09419,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09447,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09492,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09558,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09571,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09597,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09632,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09650,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09662,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09696,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09753,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09814,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09916,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP09987,Maker-checker violation,High,Control exception,Maker and checker are the same employee
+APP00026,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00046,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00059,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00096,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00125,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00126,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00144,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00167,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00168,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00170,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00192,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00321,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00329,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00400,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00405,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00459,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00467,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00473,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00474,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00505,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00531,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00539,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00571,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00575,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00656,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00685,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00704,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00736,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00738,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00743,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00768,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00775,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00783,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00817,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00869,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00901,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00960,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01002,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01016,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01042,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01046,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01129,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01156,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01160,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01205,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01208,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01214,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01217,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01227,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01242,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01260,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01268,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01277,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01325,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01344,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01350,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01404,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01426,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01433,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01442,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01465,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01482,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01511,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01529,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01540,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01551,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01563,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01610,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01614,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01660,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01744,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01750,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01760,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01792,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01804,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01807,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01820,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01865,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01907,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01927,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01942,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01963,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP01990,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02040,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02050,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02067,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02070,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02148,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02157,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02162,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02184,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02192,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02224,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02243,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02282,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02289,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02328,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02375,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02377,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02457,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02458,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02528,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02542,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02560,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02619,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02626,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02630,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02635,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02670,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02673,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02676,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02680,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02734,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02805,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02841,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02893,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02898,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02903,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02968,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02974,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP02990,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03087,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03178,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03222,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03225,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03256,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03269,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03281,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03379,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03408,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03428,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03470,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03486,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03499,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03507,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03516,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03561,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03587,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03592,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03618,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03625,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03632,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03731,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03756,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03766,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03794,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03803,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03810,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03839,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03848,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03884,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03888,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03906,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03927,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03931,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP03996,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04041,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04075,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04090,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04095,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04101,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04129,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04147,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04170,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04186,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04195,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04209,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04240,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04285,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04328,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04425,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04445,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04495,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04496,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04504,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04505,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04511,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04522,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04540,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04590,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04593,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04620,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04668,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04745,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04759,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04767,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04812,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04871,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04883,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04884,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP04955,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05020,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05037,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05098,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05128,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05136,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05142,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05197,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05221,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05227,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05235,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05245,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05249,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05283,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05299,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05301,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05304,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05320,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05333,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05380,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05435,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05439,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05496,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05513,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05518,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05540,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05580,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05640,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05643,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05663,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05667,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05686,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05701,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05771,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05825,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05848,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05883,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05884,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05890,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05918,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05954,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05991,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP05997,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06003,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06009,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06050,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06074,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06081,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06100,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06160,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06166,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06183,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06186,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06194,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06231,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06275,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06343,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06360,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06376,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06383,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06384,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06424,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06449,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06511,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06549,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06555,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06567,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06579,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06596,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06643,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06657,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06659,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06673,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06685,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06725,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06768,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06788,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06827,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06852,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06856,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06952,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06962,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06982,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06987,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP06998,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07026,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07039,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07043,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07075,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07089,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07135,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07166,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07168,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07171,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07184,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07256,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07258,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07302,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07305,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07406,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07481,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07494,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07518,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07523,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07524,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07537,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07548,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07570,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07578,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07610,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07641,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07644,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07656,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07661,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07663,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07686,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07697,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07709,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07800,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07825,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07872,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07897,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07904,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07930,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07941,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07954,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP07987,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08003,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08012,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08013,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08018,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08022,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08023,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08137,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08163,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08179,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08184,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08196,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08252,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08258,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08280,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08291,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08295,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08313,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08318,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08323,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08358,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08371,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08374,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08384,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08391,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08460,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08494,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08511,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08554,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08577,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08600,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08619,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08634,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08650,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08675,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08691,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08695,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08711,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08734,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08740,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08760,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08770,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08786,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08817,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08822,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08847,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08853,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08861,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08972,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08978,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08992,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP08999,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09023,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09031,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09104,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09105,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09126,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09165,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09168,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09209,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09217,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09267,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09277,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09294,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09349,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09354,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09370,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09386,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09387,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09395,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09440,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09449,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09469,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09480,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09500,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09502,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09567,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09605,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09616,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09653,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09685,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09731,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09803,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09820,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09837,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09840,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09844,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09864,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09933,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09945,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP09973,Document verification failure,Medium,Control exception,Documents not verified on approved application
+APP00041,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00060,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00076,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00087,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00147,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00167,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00213,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00308,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00411,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00502,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00626,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00632,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00647,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00681,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00709,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00735,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00737,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00810,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00820,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00839,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00846,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00868,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00933,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00969,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00980,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00992,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01022,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01031,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01054,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01059,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01136,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01162,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01192,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01208,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01228,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01255,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01273,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01331,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01348,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01353,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01359,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01402,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01467,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01595,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01603,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01639,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01646,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01653,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01747,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01767,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01787,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01790,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01840,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01871,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01875,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01921,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01959,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP01960,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02020,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02058,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02069,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02326,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02334,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02345,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02397,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02417,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02483,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02602,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02620,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02661,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02724,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02798,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02838,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02871,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02898,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02928,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP02963,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03015,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03026,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03116,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03197,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03244,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03293,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03325,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03384,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03425,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03507,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03554,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03566,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03578,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03593,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03637,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03638,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03644,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03663,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03681,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03743,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03772,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03783,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03820,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03835,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03851,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03865,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03884,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP03962,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04054,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04089,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04131,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04172,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04205,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04272,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04288,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04332,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04393,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04433,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04463,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04479,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04505,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04536,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04574,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04622,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04640,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04654,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04670,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04694,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04720,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04761,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04790,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04905,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP04908,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05011,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05112,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05152,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05170,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05187,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05227,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05278,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05389,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05501,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05522,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05557,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05576,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05596,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05693,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05701,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05722,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05760,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05804,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05814,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05857,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP05859,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06023,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06038,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06103,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06136,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06171,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06221,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06285,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06329,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06431,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06455,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06491,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06591,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06631,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06664,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06724,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06760,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06775,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06794,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06808,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06841,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06854,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06884,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06886,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06937,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP06961,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07085,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07097,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07127,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07152,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07184,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07209,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07217,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07219,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07240,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07259,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07349,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07386,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07405,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07412,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07443,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07461,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07552,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07561,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07599,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07611,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07702,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07705,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07711,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07715,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07727,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07819,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07821,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07843,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07889,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07960,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP07998,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08042,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08087,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08118,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08173,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08181,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08186,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08200,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08217,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08304,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08472,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08497,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08519,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08527,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08530,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08541,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08568,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08626,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08663,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08686,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08784,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08797,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08919,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08926,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP08999,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09025,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09045,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09097,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09120,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09151,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09161,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09177,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09216,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09328,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09349,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09368,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09412,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09511,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09548,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09650,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09704,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09736,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09739,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09787,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09893,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09951,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09953,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP09956,Approval limit exceeded,High,Control exception,Approval amount exceeds authorised limit
+APP00039,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00063,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00120,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00160,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00196,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00314,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00337,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00369,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00373,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00389,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00415,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00450,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00480,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00559,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00579,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00607,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00649,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00718,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00736,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00750,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00757,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00777,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00820,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00918,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00973,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00988,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01015,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01019,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01040,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01043,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01064,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01071,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01093,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01099,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01129,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01139,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01143,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01152,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01171,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01198,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01228,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01253,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01296,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01390,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01421,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01458,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01510,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01643,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01691,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01719,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01720,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01748,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01750,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01769,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01772,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01796,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01804,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01820,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01828,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01858,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01921,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP01940,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02022,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02054,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02068,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02139,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02192,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02201,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02214,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02236,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02243,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02271,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02327,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02382,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02445,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02491,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02498,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02525,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02542,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02548,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02624,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02705,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02707,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02715,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02731,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02769,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02806,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02817,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02888,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP02890,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03002,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03016,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03093,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03103,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03159,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03164,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03193,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03214,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03255,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03322,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03406,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03492,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03494,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03503,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03508,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03538,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03560,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03619,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03651,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03673,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03678,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03696,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03808,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP03884,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04058,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04177,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04281,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04364,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04388,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04406,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04497,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04575,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04615,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04653,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04663,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04682,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04694,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04716,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04752,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04756,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04760,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04770,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04857,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP04962,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05088,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05119,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05142,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05146,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05162,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05190,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05262,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05341,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05375,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05387,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05393,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05403,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05410,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05417,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05420,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05447,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05484,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05540,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05598,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05606,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05653,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05672,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05678,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05679,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05695,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05716,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05756,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05761,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05841,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05850,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05973,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05988,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP05998,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06001,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06009,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06063,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06141,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06169,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06179,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06235,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06267,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06361,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06403,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06476,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06512,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06565,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06586,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06591,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06625,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06683,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06701,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06738,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06755,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06776,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06839,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06845,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06861,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06878,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06910,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06921,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06950,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP06957,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07004,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07037,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07055,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07062,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07112,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07117,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07220,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07223,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07264,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07277,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07343,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07352,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07367,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07458,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07463,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07506,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07597,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07603,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07690,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07728,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07818,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07833,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07845,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07854,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07855,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP07886,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08023,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08025,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08056,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08071,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08075,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08104,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08136,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08155,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08192,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08200,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08208,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08219,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08267,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08268,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08284,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08326,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08355,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08360,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08372,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08389,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08416,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08463,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08510,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08545,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08565,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08666,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08716,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08730,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08823,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08858,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08902,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP08939,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09077,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09130,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09150,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09241,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09250,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09258,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09313,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09381,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09402,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09406,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09412,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09416,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09548,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09561,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09579,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09599,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09654,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09760,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09770,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09804,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09805,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09810,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09880,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09922,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP09938,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP10000,Manual override requiring review,Medium,Review indicator,Manual override requires supporting justification
+APP00069,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP00071,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP00474,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP00534,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP00693,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP00718,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP01143,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP01590,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP01617,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02031,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02099,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02119,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02137,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02412,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02487,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02492,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02513,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02526,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP02755,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03196,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03313,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03342,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03380,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03502,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03552,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03571,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03661,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03689,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03934,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP03989,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP04038,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP04109,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP04295,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP04438,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP04493,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP04933,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP04937,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05005,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05184,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05197,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05379,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05514,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05527,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05662,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP05898,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP06202,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP06315,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP06483,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP06503,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP06962,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP06989,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07054,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07090,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07183,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07207,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07356,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07389,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07435,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07448,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07637,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07645,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07967,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP07994,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP08736,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP08843,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP08913,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP08954,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09158,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09172,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09274,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09339,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09344,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09433,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09655,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09743,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09803,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold
+APP09952,Processing time above illustrative 10-day threshold,Low,Operational indicator,Processing time exceeded illustrative 10-day threshold

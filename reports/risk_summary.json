@@ -1,0 +1,9 @@
+{
+    "application_id": "APP02193",
+    "overall_control_severity": "No control exception detected",
+    "number_of_findings": 0,
+    "control_findings": [],
+    "predicted_default_probability": 0.11647277686114953,
+    "predicted_risk_band": "Low",
+    "important_notice": "The default prediction is a model-generated estimate, not a confirmed default. Control findings require human validation. The dataset is synthetic."
+}
